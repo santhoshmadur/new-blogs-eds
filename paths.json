@@ -1,6 +1,8 @@
 {
   "mappings": [
-    "/content/new-blogs-eds/:/"
+    "/content/new-blogs-eds/:/",
+    "/content/new-blogs-eds/configuration:/.helix/config.json",
+    "/content/new-blogs-eds/metadata:/metadata.json"
   ],
   "includes": [
     "/content/new-blogs-eds/"
